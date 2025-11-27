@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritmos de Ordenamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Algoritmos de Ordenamento Clássicos</h1>
+        <p>Insira uma sequência de números separados por vírgula (ex: 5,3,8,1,9).</p>
+    </header>
+
+    <main>
+        <div class="input-section">
+            <input type="text" id="inputArray" placeholder="Ex: 5,3,8,1,9">
+            <button onclick="processInput()">Preparar Lista</button>
+        </div>
+
+        <section class="results">
+            <h2>Resultados</h2>
+            <div class="output-group">
+                <label>Lista Original:</label>
+                <div id="originalList" class="list-display"></div>
+            </div>
+            <div class="output-group">
+                <label>Lista Ordenada:</label>
+                <div id="sortedList" class="list-display sorted">Aguardando execução...</div>
+            </div>
+        </section>
+
+        <section class="controls">
+            <h2>Escolha o Algoritmo:</h2>
+            <button onclick="executeSort('bubble')">Executar Bubble Sort</button>
+            <button onclick="executeSort('selection')">Executar Selection Sort</button>
+            <button onclick="executeSort('insertion')">Executar Insertion Sort</button>
+            <button onclick="executeSort('merge')">Executar Merge Sort</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Atividade Prática de Algoritmos de Ordenamento.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
